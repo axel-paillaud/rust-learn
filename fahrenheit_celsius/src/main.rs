@@ -22,7 +22,7 @@ fn main() {
 
                 println!("{temp_in_fahreinheit:.1}°F");
                 break;
-            },
+            }
             "2" => {
                 println!("Enter the temperature in Fahreinheit:");
 
@@ -30,7 +30,7 @@ fn main() {
 
                 println!("{temp_in_celsius:.1}°C");
                 break;
-            },
+            }
             _ => {
                 println!("Choose a number between 1 and 2");
             }
