@@ -24,32 +24,24 @@ fn main() {
 
         match user_choice {
             'f' => {
+                println!("Enter the temperature in Celsius:");
 
+                let temp_in_fahreinheit = celsius_to_fahreinheit(read_temperature());
+
+                println!("{temp_in_fahreinheit:.1}°F");
+                break;
             },
             'c' => {
+                println!("Enter the temperature in Fahreinheit:");
 
+                let temp_in_celsius = fahreinheit_to_celsius(read_temperature());
+
+                println!("{temp_in_celsius:.1}°C");
+                break;
             },
             _ => {
-
+                println!("Choose a letter between c and f");
             }
-        }
-
-        if user_choice == 'f' {
-            println!("Enter the temperature in Celsius:");
-
-            let temp_in_fahreinheit = celsius_to_fahreinheit(read_temperature());
-
-            println!("{temp_in_fahreinheit:.1}°F");
-            break;
-        } else if user_choice == 'c' {
-            println!("Enter the temperature in Fahreinheit:");
-
-            let temp_in_celsius = fahreinheit_to_celsius(read_temperature());
-
-            println!("{temp_in_celsius:.1}°C");
-            break;
-        } else {
-            println!("Choose a letter between c and f");
         }
     }
 }
