@@ -5,8 +5,8 @@ fn main() {
     println!("From Fahreinheit to Celsius, or Celsius to Fahreinheit ?");
 
     loop {
-        println!("Celsius to Fahreinheit: 1");
-        println!("Fahreinheit to Celsius: 2");
+        println!("1. Celsius to Fahreinheit");
+        println!("2. Fahreinheit to Celsius");
 
         let mut user_choice = String::new();
 
@@ -14,15 +14,8 @@ fn main() {
             .read_line(&mut user_choice)
             .expect("Failed to read line.");
 
-        let user_choice: u8 = match user_choice.trim().parse() {
-            Ok(num) => num,
-            Err(_) => {
-                continue;
-            }
-        };
-
-        match user_choice {
-            1 => {
+        match user_choice.trim() {
+            "1" => {
                 println!("Enter the temperature in Celsius:");
 
                 let temp_in_fahreinheit = celsius_to_fahreinheit(read_temperature());
@@ -30,7 +23,7 @@ fn main() {
                 println!("{temp_in_fahreinheit:.1}°F");
                 break;
             },
-            2 => {
+            "2" => {
                 println!("Enter the temperature in Fahreinheit:");
 
                 let temp_in_celsius = fahreinheit_to_celsius(read_temperature());
