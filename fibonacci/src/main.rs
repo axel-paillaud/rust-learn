@@ -45,3 +45,16 @@ fn fibonacci(mut x: u32) -> u64 {
 
     i + j
 }
+
+// fn fibonacci(mut x: u32) -> u64 {
+//     let mut i = 0;
+//     let mut j = 1;
+//
+//     for element in x {
+//         let old_j = j;
+//         j += i;
+//         i = old_j;
+//     }
+//
+//     i
+// }
