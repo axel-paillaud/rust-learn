@@ -20,11 +20,31 @@ fn main() {
             }
         };
 
-        println!("F({user_fibonacci}) = x");
+        let fibonacci = fibonacci(user_fibonacci);
+
+        println!("F({user_fibonacci}) = {fibonacci}");
+        break;
     }
 }
 
-// 0 1 1 2 3 5 8 13 21 ...
-fn fibonacci(x: u32) -> u32 {
-    return x;
+fn fibonacci(mut x: u32) -> u32 {
+    let mut i = 0;
+    let mut j = 1;
+    let mut old_j;
+
+    if x == 0 {
+        return 0;
+    } else if x == 1 {
+        return 1;
+    }
+
+    while x != 2 {
+        old_j = j;
+        j += i;
+        i = old_j;
+        x -= 1;
+    }
+
+
+    return i + j;
 }
