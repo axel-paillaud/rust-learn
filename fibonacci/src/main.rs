@@ -44,5 +44,5 @@ fn fibonacci(mut x: u32) -> u64 {
     }
 
 
-    return i + j;
+    i + j
 }
