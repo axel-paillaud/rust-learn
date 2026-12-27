@@ -28,7 +28,6 @@ fn main() {
 fn fibonacci(mut x: u32) -> u64 {
     let mut i = 0;
     let mut j = 1;
-    let mut old_j;
 
     if x == 0 {
         return 0;
@@ -37,7 +36,7 @@ fn fibonacci(mut x: u32) -> u64 {
     }
 
     while x != 2 {
-        old_j = j;
+        let old_j = j;
         j += i;
         i = old_j;
         x -= 1;
