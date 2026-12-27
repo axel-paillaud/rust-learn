@@ -7,10 +7,10 @@ fn main() {
         let mut n = String::new();
 
         io::stdin()
-            .read_line(&mut user_fibonacci)
+            .read_line(&mut n)
             .expect("Failed to read line.");
 
-        let n: u32 = match user_fibonacci.trim().parse() {
+        let n: u32 = match n.trim().parse() {
             Ok(num) => num,
             Err(_) => {
                 println!("Please enter a valid number");
@@ -18,14 +18,14 @@ fn main() {
             }
         };
 
-        let fibonacci = fibonacci(user_fibonacci);
+        let fibonacci = fibonacci(n);
 
-        println!("F({user_fibonacci}) = {fibonacci}");
+        println!("F({n}) = {fibonacci}");
         break;
     }
 }
 
-fn fibonacci(mut x: u32) -> u32 {
+fn fibonacci(mut x: u32) -> u64 {
     let mut i = 0;
     let mut j = 1;
     let mut old_j;
