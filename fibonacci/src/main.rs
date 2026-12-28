@@ -11,8 +11,8 @@ fn main() {
             .expect("Failed to read line.");
 
         let n: u32 = match n.trim().parse() {
-            Ok(93) => {
-                println!("Number out of range");
+            Ok(93..) => {
+                println!("Number out of range (max: 92)");
                 continue;
             }
             Ok(num) => num,
