@@ -11,6 +11,10 @@ fn main() {
             .expect("Failed to read line.");
 
         let n: u32 = match n.trim().parse() {
+            Ok(93) => {
+                println!("Number out of range");
+                continue;
+            }
             Ok(num) => num,
             Err(_) => {
                 println!("Please enter a valid number");
