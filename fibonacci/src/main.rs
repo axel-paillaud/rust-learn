@@ -25,36 +25,15 @@ fn main() {
     }
 }
 
-fn fibonacci(mut x: u32) -> u64 {
+fn fibonacci(x: u32) -> u64 {
     let mut i = 0;
     let mut j = 1;
 
-    if x == 0 {
-        return 0;
-    } else if x == 1 {
-        return 1;
-    }
-
-    while x != 2 {
+    for _ in 0..x {
         let old_j = j;
         j += i;
         i = old_j;
-        x -= 1;
     }
 
-
-    i + j
+    i
 }
-
-// fn fibonacci(mut x: u32) -> u64 {
-//     let mut i = 0;
-//     let mut j = 1;
-//
-//     for element in x {
-//         let old_j = j;
-//         j += i;
-//         i = old_j;
-//     }
-//
-//     i
-// }
